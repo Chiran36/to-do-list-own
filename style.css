@@ -1,0 +1,181 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #fadca3;
+}
+
+h1,
+h2 {
+    color: #ffff;
+    text-align: center;
+}
+input[type="text"]{
+    color: #050505;
+    font-weight: bold;
+}
+
+.container {
+    width: 60%;
+    margin: 2rem auto;
+    background-color: #292121;
+    border-radius: 10px;
+}
+
+#add-item-section{
+    text-align: center;
+   
+    
+}
+#add-item-section input,button{
+    margin: auto;
+}
+#section-one{
+    padding: 1em 0 0 0;
+    
+}
+#section-two{
+    padding: 0 0 1em 0;
+    
+}
+
+article {
+    display: flex;
+    justify-content: center;
+}
+
+
+input {
+    color: #ffff;
+    box-sizing: border-box;
+    margin: 0.6em;
+    outline: none;
+    border: none;
+    font-size: 1.4rem;
+    border-radius: 10px;
+    padding: 0.6em;
+    height: 2em;
+    
+}
+
+button {
+    background-color: #2e60ea;
+    height: 40px;
+    margin: 0.6em;
+    padding: 0 1.4em;
+    border-radius: 10px;
+    font-size: 1.4rem;
+    outline: none;
+    border: none;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin: 5px auto;
+    width: 70%;
+    font-size: 1.4rem;
+    font-family: sans-serif;
+    font-weight: bold;
+    border: 2px solid #fbfbfb;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+li input {
+    vertical-align: middle;
+}
+
+li label {
+    color: #ffff;
+    vertical-align: middle;
+}
+
+.inside-list {
+
+    vertical-align: middle;
+
+
+}
+
+#button-list-container {
+    display: flex;
+    justify-self: start;
+    vertical-align: middle;
+
+}
+
+#button-list-container button {
+    color: rgb(238, 20, 20);
+    background: none;
+    border: 2px solid red;
+    margin: auto 2px;
+
+}
+
+.checkList{
+   
+    text-decoration: line-through;
+     text-decoration-color: #5f5c5c;
+     color: #5f5c5c;
+}
+
+#taskCount{
+    height: 10vh;
+}
+
+#taskCount p{
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: #fadca3;
+}
+
+@media (max-width: 600px) {
+ .container {
+    width: 100%;
+    margin: 2rem auto;
+    background-color: #292121;
+    border-radius: 10px;
+}
+input {
+    color: #ffff;
+    box-sizing: border-box;
+    margin: 0.6em;
+    outline: none;
+    border: none;
+    font-size: 1.4rem;
+    border-radius: 10px;
+    padding: 0.6em;
+    height: 2em;
+    width: 90%;
+}
+li {
+    margin: 5px auto;
+    width: 70%;
+    font-size: 1.4rem;
+    font-family: sans-serif;
+    font-weight: bold;
+    border: 2px solid #fbfbfb;
+    border-radius: 10px;
+    display: block;
+    
+}
+#inside-list-left{
+    display: flex;
+    justify-content: flex-start;
+    border: 2px solid red;
+}
+#inside-list-left input{
+    border: 2px solid green;
+    font-size: small;
+}
+#inside-list-left label{
+        border: 2px solid green;
+
+}
+}
